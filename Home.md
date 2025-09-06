@@ -30,8 +30,7 @@ Este software será integral, escalable y orientado a resultados, diferenciándo
 | Líder Técnico      | Juan Camilo                |Lider tecnico                     |
 | Integrante 1 equipo| Simón Tovar T              |Programador                     |
 | Integrante 2 equipo| Jerónimo Rodríguez         |Programador                     |
-| Integrante 3 equipo| Juan Esteban Orrego        |Programador                     |
-| Integrante 4 equipo| Alexander Vargas           |Programador                     |
+| Integrante 3 equipo| Alexander Vargas           |Programador                     |
 
 ***
 # [Video primera entrega](https://youtu.be/nddGDSPCeGw)
