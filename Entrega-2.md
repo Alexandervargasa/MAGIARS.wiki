@@ -73,17 +73,7 @@ El cono de incertidumbre muestra una variación de **34.9 story points** entre e
 
 3. **Combinación de factores:** HU-06F (Medium uncertainty + High complexity) y HU-20NF (High uncertainty + High complexity) amplifican el riesgo.
 
-**Capacidad del equipo:**
-Con una velocidad promedio estimada de **20 SP por sprint**, el escenario más probable de 83 SP requeriría aproximadamente **4.15 sprints** para completarse. Sin embargo:
-- En el mejor caso: 3.3 sprints
-- En el peor caso: 5.0 sprints
 
-**Estrategia recomendada:**
-Dado el tamaño del backlog y la incertidumbre, se recomienda:
-1. **Priorizar historias de baja incertidumbre** al inicio del sprint para generar momentum
-2. **Realizar refinamiento continuo** de HU-06F y HU-20NF durante las primeras semanas
-3. **Considerar dividir el Sprint 2** en dos iteraciones más pequeñas de ~40 SP cada una
-4. **Implementar checkpoints semanales** para evaluar progreso vs. estimación y ajustar plan
 
 ---
 
