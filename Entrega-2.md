@@ -4,24 +4,6 @@
 
 El proyecto MAGIARS contempla 11 historias de usuario para el Sprint 2, con un total de **83 Story Points** en el escenario más probable. El análisis del backlog mediante el template Excel revela información crucial sobre la distribución de esfuerzo, incertidumbre y complejidad del proyecto.
 
-#### Historias de Usuario del Sprint 2:
-
-| ID | Historia de Usuario | T-Shirt Size | Story Points | Business Uncertainty | Technical Complexity |
-|----|---------------------|--------------|--------------|---------------------|---------------------|
-| HU-03F | Escalar mi caso a un humano | M | 8 | Low | Medium |
-| HU-06F | Entrenar nuevas respuestas y ajustar intenciones | L | 13 | Medium | High |
-| HU-07F | Consultar métricas e informes | M | 8 | Low | Medium |
-| HU-08F | Consultar preguntas frecuentes | S | 5 | Low | Low |
-| HU-09F | Recibir notificación cuando mi caso fue respondido | S | 5 | Low | Low |
-| HU-12F | Definir horarios de disponibilidad del chatbot | S | 5 | Low | Low |
-| HU-14F | Asignar permisos diferenciados a otros usuarios | M | 8 | Medium | Medium |
-| HU-15F | Valorar la atención recibida (encuesta breve) | S | 5 | Low | Low |
-| HU-16F | Etiquetar conversaciones por tema | S | 5 | Low | Low |
-| HU-17NF | Que el chatbot use un lenguaje natural cercano y amigable | M | 8 | Medium | Medium |
-| HU-20NF | Que el chatbot escale horizontalmente con la demanda | L | 13 | High | High |
-
-**Total Story Points:** 83 puntos (escenario más probable)
-
 ---
 
 ### Análisis por Tamaño de Historias (Features analysis by Size)
