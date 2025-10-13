@@ -1,26 +1,123 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><p>Claro, aquí está el documento completo en formato Markdown normal:</p>
-<hr>
-<h1>Entrega 2: Arquitectura</h1>
-<p><strong>Proyecto:</strong> MAGIARS - Sistema de Asistencia Inteligente para Redes Sociales</p>
-<hr>
-<h2>Sección 1: Entrega2_Template_HistoriasUsuario y Cono de la Incertidumbre</h2>
-<h3>Análisis del Backlog y Estimación</h3>
-<p>El proyecto MAGIARS contempla las siguientes historias de usuario principales para el Sprint 2:</p>
-<p><strong>Historias de Usuario del Sprint 2:</strong></p>
+## Sección 1: Entrega2_Template_HistoriasUsuario y Cono de la Incertidumbre
 
-ID | Historia de Usuario | T-Shirt Size | Story Points | Business Uncertainty | Technical Complexity
--- | -- | -- | -- | -- | --
-HU-03F | Escalar mi caso a un humano | M | 8 | Low | Medium
-HU-06F | Entrenar nuevas respuestas y ajustar intenciones | L | 13 | Medium | High
-HU-07F | Consultar métricas e informes | M | 8 | Low | Medium
-HU-08F | Consultar preguntas frecuentes | S | 5 | Low | Low
-HU-09F | Recibir notificación cuando mi caso fue respondido | S | 5 | Low | Low
-HU-14F | Asignar permisos diferenciados a otros usuarios | M | 8 | Medium | Medium
-HU-16F | Etiquetar conversaciones por tema | S | 5 | Low | Low
-HU-20NF | Que el chatbot escale horizontalmente con la demanda | L | 13 | High | High
+### Análisis del Backlog y Estimación
 
+El proyecto MAGIARS contempla 11 historias de usuario para el Sprint 2, con un total de **83 Story Points** en el escenario más probable. El análisis del backlog mediante el template Excel revela información crucial sobre la distribución de esfuerzo, incertidumbre y complejidad del proyecto.
+
+#### Historias de Usuario del Sprint 2:
+
+| ID | Historia de Usuario | T-Shirt Size | Story Points | Business Uncertainty | Technical Complexity |
+|----|---------------------|--------------|--------------|---------------------|---------------------|
+| HU-03F | Escalar mi caso a un humano | M | 8 | Low | Medium |
+| HU-06F | Entrenar nuevas respuestas y ajustar intenciones | L | 13 | Medium | High |
+| HU-07F | Consultar métricas e informes | M | 8 | Low | Medium |
+| HU-08F | Consultar preguntas frecuentes | S | 5 | Low | Low |
+| HU-09F | Recibir notificación cuando mi caso fue respondido | S | 5 | Low | Low |
+| HU-12F | Definir horarios de disponibilidad del chatbot | S | 5 | Low | Low |
+| HU-14F | Asignar permisos diferenciados a otros usuarios | M | 8 | Medium | Medium |
+| HU-15F | Valorar la atención recibida (encuesta breve) | S | 5 | Low | Low |
+| HU-16F | Etiquetar conversaciones por tema | S | 5 | Low | Low |
+| HU-17NF | Que el chatbot use un lenguaje natural cercano y amigable | M | 8 | Medium | Medium |
+| HU-20NF | Que el chatbot escale horizontalmente con la demanda | L | 13 | High | High |
+
+**Total Story Points:** 83 puntos (escenario más probable)
+
+---
+
+### Análisis por Tamaño de Historias (Features analysis by Size)
+
+**Distribución del esfuerzo:**
+- **Small (S):** 30.1% del esfuerzo → 5 historias de usuario → 25 SP
+- **Medium (M):** 38.6% del esfuerzo → 4 historias de usuario → 32 SP  
+- **Large (L):** 31.3% del esfuerzo → 2 historias de usuario → 26 SP
+- **XS, XL, XXL:** 0% (no hay historias de estos tamaños)
+
+**Interpretación:**
+El backlog tiene una distribución balanceada entre historias pequeñas, medianas y grandes. La mayoría del esfuerzo (38.6%) se concentra en historias de tamaño medio, lo cual es saludable pues indica que el equipo ha descompuesto adecuadamente las funcionalidades complejas. Las 5 historias pequeñas (30.1% del esfuerzo total) representan funcionalidades bien definidas y de baja complejidad, mientras que las 2 historias grandes (31.3%) corresponden a funcionalidades estratégicas que requieren mayor inversión: el entrenamiento del bot (HU-06F) y el escalamiento horizontal (HU-20NF).
+
+---
+
+### Análisis por Incertidumbre de Negocio (Features analysis by Uncertainty)
+
+**Distribución de incertidumbre:**
+- **Low:** 49.4% del esfuerzo → 41 SP (escenario más probable)
+- **Medium:** 34.9% del esfuerzo → 29 SP  
+- **High:** 15.7% del esfuerzo → 13 SP
+
+**Interpretación:**
+Casi la mitad del esfuerzo del sprint (49.4%) corresponde a historias con baja incertidumbre de negocio, lo que indica que el equipo tiene claridad sobre los requisitos de estas funcionalidades. Esto incluye historias como el FAQ, las notificaciones, el etiquetado y la calificación de servicio. 
+
+El 34.9% del esfuerzo tiene incertidumbre media, principalmente en historias que requieren definiciones más detalladas de procesos (entrenamiento del bot, permisos de usuarios, lenguaje natural). Solo el 15.7% presenta alta incertidumbre de negocio, correspondiente únicamente a la historia de escalamiento horizontal (HU-20NF), que requiere decisiones arquitectónicas importantes sobre infraestructura y capacidad.
+
+**Recomendación:** Priorizar reuniones de refinamiento con el Product Owner para las historias de incertidumbre media y alta, especialmente HU-06F, HU-14F, HU-17NF y HU-20NF.
+
+---
+
+### Análisis por Complejidad Técnica (Features analysis by Complexity)
+
+**Distribución de complejidad:**
+- **Low:** 30.1% del esfuerzo → 25 SP
+- **Medium:** 38.6% del esfuerzo → 32 SP  
+- **High:** 31.3% del esfuerzo → 26 SP
+
+**Interpretación:**
+La distribución de complejidad técnica está relativamente equilibrada, con una ligera concentración en complejidad media (38.6%). Las historias de baja complejidad (30.1%) son funcionalidades CRUD estándar o features que utilizan patrones bien conocidos por el equipo.
+
+El 31.3% de alta complejidad técnica corresponde a dos historias críticas:
+- **HU-06F (Entrenar respuestas):** Requiere implementar un sistema de procesamiento de lenguaje natural, gestión de intenciones y palabras clave, posiblemente integrando con APIs de IA.
+- **HU-20NF (Escalamiento horizontal):** Implica rediseñar la arquitectura para soportar múltiples instancias, implementar balanceo de carga, y gestionar sesiones distribuidas.
+
+**Riesgo identificado:** Las dos historias de mayor complejidad (L size + High complexity) suman 26 story points, lo que representa el 31.3% del sprint. Existe riesgo de bloqueos técnicos o subestimación.
+
+**Recomendación:** Asignar a los desarrolladores más experimentados (Senior y CL) a estas historias, realizar spikes técnicos al inicio del sprint, y considerar la posibilidad de dividir HU-20NF en subtareas más manejables.
+
+---
+
+### Análisis del Cono de la Incertidumbre
+
+**Proyección de Story Points:**
+- **Best Case (escenario optimista):** 65.6 SP
+- **Most Likely (escenario más probable):** 83.0 SP
+- **Worst Case (escenario pesimista):** 100.5 SP
+
+**Rango de incertidumbre:** ±20.6% respecto al escenario más probable
+
+**Interpretación del Cono:**
+El cono de incertidumbre muestra una variación de **34.9 story points** entre el mejor y peor escenario, lo que representa una variabilidad significativa. Esta amplitud se debe principalmente a:
+
+1. **Historias con alta incertidumbre:** HU-06F y HU-20NF tienen un cone of uncertainty del 20%, lo que amplía significativamente el rango de estimación.
+
+2. **Historias de tamaño Large:** Las dos historias L contribuyen desproporcionadamente a la variabilidad total debido a su magnitud.
+
+3. **Combinación de factores:** HU-06F (Medium uncertainty + High complexity) y HU-20NF (High uncertainty + High complexity) amplifican el riesgo.
+
+**Capacidad del equipo:**
+Con una velocidad promedio estimada de **20 SP por sprint**, el escenario más probable de 83 SP requeriría aproximadamente **4.15 sprints** para completarse. Sin embargo:
+- En el mejor caso: 3.3 sprints
+- En el peor caso: 5.0 sprints
+
+**Estrategia recomendada:**
+Dado el tamaño del backlog y la incertidumbre, se recomienda:
+1. **Priorizar historias de baja incertidumbre** al inicio del sprint para generar momentum
+2. **Realizar refinamiento continuo** de HU-06F y HU-20NF durante las primeras semanas
+3. **Considerar dividir el Sprint 2** en dos iteraciones más pequeñas de ~40 SP cada una
+4. **Implementar checkpoints semanales** para evaluar progreso vs. estimación y ajustar plan
+
+---
+
+### Conclusiones del Análisis
+
+1. **Balance saludable:** El backlog presenta una distribución equilibrada de tamaños, con predominancia de historias pequeñas y medianas fáciles de gestionar.
+
+2. **Riesgo concentrado:** El 31.3% del esfuerzo está en dos historias de alta complejidad y/o incertidumbre, lo que representa el principal riesgo del sprint.
+
+3. **Claridad de requisitos:** El 49.4% del esfuerzo tiene baja incertidumbre de negocio, indicando buena preparación del backlog.
+
+4. **Desafío técnico:** El 69.9% del esfuerzo tiene complejidad media o alta, lo que requerirá fuerte colaboración técnica y posiblemente investigación de soluciones.
+
+5. **Capacidad realista:** Con 83 SP en total y una velocidad estimada de 20 SP por sprint, el equipo debe considerar que este backlog representa trabajo para múltiples iteraciones, no un solo sprint.
+
+---
 
 ## Sección 2: Aspectos generales de la entrega
 
